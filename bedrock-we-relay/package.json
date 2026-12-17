@@ -1,0 +1,13 @@
+{
+  "name": "bedrock-ws-relay",
+  "version": "1.0.0",
+  "description": "WebSocket-to-RakNet Bedrock Relay for Browser Clients",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.45.0",
+    "ws": "^8.18.0"
+  }
+}
