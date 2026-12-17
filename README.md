@@ -2,7 +2,7 @@
 
 A web-based Bedrock-style Eaglercraft client built to run directly in modern browsers using JavaScript, WebAssembly/Rust (`cargo.toml`), and EPK asset bundles.
 
-🌐 **Live Demo:** mc7-minecraft.github.io/Eaglercraft-26.1.1-BEDROCK/
+🌐 **Live Demo:** (mc7-minecraft.github.io/Eaglercraft-26.1.1-BEDROCK/)
 
 ---
 
